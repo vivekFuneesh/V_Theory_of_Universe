@@ -1,4 +1,7 @@
  # <Copyright (C) Vivek Mangla 2026>
+              
+   Licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International. 
+   https://creativecommons.org/licenses/by-nc-sa/4.0/
  
 # V_Theory_of_Universe
 Formalization of working of universe within a single cycle.
